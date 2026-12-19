@@ -24,6 +24,7 @@ This repository is a public concept bundle and a small visual demo. All names, n
 ## Try the demo
 
 Open `index.html` in a browser. It uses fake sample data only and works offline.
+The real thing, when offered, lives on the main site as a whole page. This demo is not the entry point and takes no real information.
 
 ## Premium
 
